@@ -1,14 +1,5 @@
 // Câmera e Iluminação básica
-//
-// Este código serve como base para toda a disciplina.
-// Ele implementa:
-// - OpenGL moderno (pipeline programável)
-// - Um modelo geométrico simples (cubo)
-// - Transformações de modelo, visualização (câmera) e projeção
-// - Uma câmera no estilo FPS (yaw + pitch)
-//
-// A partir deste exemplo, novos conceitos serão adicionados gradualmente
-// (iluminação, materiais, texturas, visibilidade, sombras, etc.)
+
 
 #include <iostream>
 #include <glad/glad.h>
